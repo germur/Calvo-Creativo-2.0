@@ -277,8 +277,7 @@ export default function ElArtista() {
                                     <span className="text-paper/30">/</span>
                                     <div id="bjj" className="flex items-center gap-2 scroll-mt-32">
                                         <span className="text-sm">BJJ</span>
-                                        <svg width="136" height="62" viewBox="0 0 136 62" role="img" aria-label="Antes, cinturón blanco con cuatro rayas. Ahora, cinturón azul.">
-                                            <title>Cinturón azul de BJJ · 18 de diciembre de 2026</title>
+                                        <svg width="136" height="62" viewBox="0 0 136 62" role="img" aria-label="Antes, cinturón blanco con cuatro rayas. Cinturón azul desde el 18 de diciembre de 2026.">
                                             <g opacity=".75">
                                                 <rect x="4" y="5" width="128" height="21" rx="2" fill="#fffaf0" />
                                                 <path fill="#161514" d="M86 5h40v21H86z" />
