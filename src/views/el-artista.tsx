@@ -272,19 +272,23 @@ export default function ElArtista() {
                         <div className="space-y-6 font-mono">
                             <div>
                                 <div className="text-xs uppercase text-paper/50 mb-1">Discipline</div>
-                                <div className="text-xl font-bold flex items-center gap-3">
+                                <div className="text-xl font-bold flex flex-wrap items-center gap-3">
                                     <span>Boxing</span>
                                     <span className="text-paper/30">/</span>
-                                    <div className="flex items-center gap-2" title="BJJ White Belt (4 Stripes)" aria-label="BJJ: cinturón blanco con cuatro rayas">
+                                    <div id="bjj" className="flex items-center gap-2 scroll-mt-32">
                                         <span className="text-sm">BJJ</span>
-                                        <div className="h-6 w-32 bg-white border border-gray-300 rounded-sm flex justify-end relative shadow-sm">
-                                            <div className="h-full w-10 bg-black flex items-center justify-evenly px-1">
-                                                <div className="w-1 h-full bg-white transform -skew-x-12"></div>
-                                                <div className="w-1 h-full bg-white transform -skew-x-12"></div>
-                                                <div className="w-1 h-full bg-white transform -skew-x-12"></div>
-                                                <div className="w-1 h-full bg-white transform -skew-x-12"></div>
-                                            </div>
-                                        </div>
+                                        <svg width="136" height="62" viewBox="0 0 136 62" role="img" aria-label="Antes, cinturón blanco con cuatro rayas. Ahora, cinturón azul.">
+                                            <title>Cinturón azul de BJJ · 18 de diciembre de 2026</title>
+                                            <g opacity=".75">
+                                                <rect x="4" y="5" width="128" height="21" rx="2" fill="#fffaf0" />
+                                                <path fill="#161514" d="M86 5h40v21H86z" />
+                                                <path stroke="white" strokeWidth="4" d="M96 5l-4 21m12-21-4 21m12-21-4 21m12-21-4 21" />
+                                            </g>
+                                            <path d="M2 28Q58 14 134 3L28 27" fill="none" stroke="#ff4930" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+                                            <rect x="4" y="35" width="128" height="25" rx="2" fill="#215bdf" stroke="#669aff" />
+                                            <path d="M5 39h126M5 43h126M5 48h126M5 52h126M5 56h126" stroke="#122c70" strokeOpacity=".42" strokeDasharray="3 1" />
+                                            <path fill="#101010" d="M86 35h40v25H86z" />
+                                        </svg>
                                     </div>
                                 </div>
                             </div>
